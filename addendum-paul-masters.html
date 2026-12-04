@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Shirt-Pocket Breach &middot; Paul Masters &middot; The Last Wave from Port Chicago</title>
+<meta name="description" content="A hypothetical brief on Paul Masters, who carried the Gadget document out of Los Alamos in his shirt pocket, and what could have happened if it had reached an adversary.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#FCFAF5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+
+:root{--paper:#FCFAF5;--card:#F5F1E8;--ink:#1E1B16;--ink-mid:#4A443A;--rule:#DCD5C6;
+  --accent:#4C7A4E;--accentb:#B4372C;--gold:#C8992F;--done:#7FA981;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Source Serif 4",Georgia,serif;font-size:16.5px;line-height:1.62;}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px 80px;}
+header{padding:34px 0 20px;border-bottom:2px solid var(--ink);}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--accentb);}
+h1{font-size:36px;margin:8px 0 0;font-weight:600;letter-spacing:-.012em;}
+.sub{color:var(--ink-mid);margin-top:10px;}
+h2{font-size:21px;margin:40px 0 2px;font-weight:600;display:flex;gap:.6em;align-items:baseline;}
+h2 .n{font-family:"IBM Plex Mono",monospace;color:var(--gold);font-size:.72em;flex:none;}
+h3{font-size:15px;font-family:"IBM Plex Mono",monospace;color:var(--accent);
+  margin:22px 0 2px;letter-spacing:.02em;}
+p{margin:9px 0 0;} p.hint{color:var(--ink-mid);font-size:15px;margin-top:4px;}
+
+p{margin:9px 0 0;} p.hint{color:var(--ink-mid);font-size:15px;margin-top:4px;}
+ul{margin:9px 0 0;padding-left:1.15rem;} li{margin:5px 0;}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:.9em;}
+.verdict{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);
+  border-radius:8px;padding:15px 18px;margin:20px 0 0;}
+.verdict b{color:var(--accent);}
+.warn{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accentb);
+  border-radius:8px;padding:15px 18px;margin:20px 0 0;}
+.warn b{color:var(--accentb);}
+.holder{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--ink-mid);margin:16px 0 0;}
+.holder b{color:var(--ink);}
+table{border-collapse:collapse;width:100%;margin:16px 0 0;font-size:15px;}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--rule);}
+th{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-mid);font-weight:500;border-bottom:1.5px solid var(--ink);}
+td:first-child{font-weight:600;width:11rem;}
+.src{font-size:14px;color:var(--ink-mid);margin-top:8px;}
+.src a{color:inherit;}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule);}
+a:hover{border-bottom-color:var(--accent);}
+footer{margin-top:52px;padding-top:16px;border-top:1px solid var(--rule);
+  font-size:14px;color:var(--ink-mid);}
+@media (max-width:640px){
+  h1{font-size:29px;} table{font-size:14px;} th,td{padding:8px 7px;}
+  td:first-child{width:auto;}
+}
+@media print{.wrap{max-width:none;} a{border:0;}}
+
+h3{font-size:18px;font-family:"Source Serif 4",Georgia,serif;color:var(--ink);
+  font-weight:600;margin:30px 0 2px;letter-spacing:-.004em;}
+h2{margin-top:44px;}
+
+/* Wikipedia links: a light dotted underline, so they read as Wikipedia at a glance. Source-card buttons (.rlink) keep their box. 7 Nov 2026. */
+a[href*="wikipedia.org"]:not(.rlink){text-decoration:none;border-bottom:1px dotted rgba(110,104,94,.5);}
+a[href*="wikipedia.org"]:not(.rlink):hover{border-bottom-color:var(--accentb,#B4372C);}
+</style>
+<style>
+.claim{font-size:19px;font-style:italic;color:var(--ink-mid);margin:12px 0 0;}
+blockquote{margin:14px 0 0;padding:6px 0 6px 16px;border-left:4px solid var(--gold);font-size:18px;}
+.more{margin-top:26px;color:var(--ink-mid);font-size:15px;}
+.note{margin-top:26px;color:var(--ink-mid);font-size:14px;border-top:1px solid var(--rule);padding-top:10px;}
+.hyp{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accentb);border-radius:8px;padding:4px 18px 14px;margin:28px 0 0;}
+.hyp h2{margin-top:14px;font-size:19px;}
+figure.ph{float:right;width:300px;max-width:45%;margin:8px 0 10px 20px;}
+figure.ph img{width:100%;border:1px solid var(--rule);display:block;}
+figcaption{font-size:13.5px;color:var(--ink-mid);margin-top:4px;line-height:1.4;}
+.row{display:grid;grid-template-columns:1fr 1fr 1.6fr 1fr;gap:14px;margin:16px 0 0;}
+.row figure{margin:0;text-align:center;}
+.row img{width:100%;height:190px;object-fit:cover;border:1px solid var(--rule);display:block;}
+.row figcaption b{color:var(--ink);display:block;}
+tr.m td{background:var(--card);}
+td:first-child{width:auto;white-space:nowrap;}
+h2::after{content:"";}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:34px;padding-top:14px;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;font-size:13px;}
+@media (max-width:640px){figure.ph{float:none;width:100%;max-width:none;margin:14px 0 0;}.row{grid-template-columns:1fr 1fr;}.row img{height:160px;}td:first-child{white-space:normal;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">2026 Addendum to Chapter 2 · A hypothetical brief &middot; port-chicago.online</div>
+  <h1>The Shirt-Pocket Breach</h1>
+  <p class="claim">Vogel calls the Gadget document a precise model of the coming bomb, then calls its theft a souvenir habit. It cannot be both.</p>
+</header>
+<h2>What Vogel tells us</h2>
+<figure class="ph"><img src="masters/masters-1944.jpg" alt="Paul and Charlie Masters, Los Alamos, 1944"><figcaption>Paul and Charlie Masters examining pot shards, Los Alamos, 1944. From Vogel, Chapter 2; courtesy of Mr. and Mrs. Wayne Clark.</figcaption></figure>
+<p>Paul Masters ran the large copying machine in the Los Alamos photo laboratory. Before he started, he signed an agreement, “under penalty of law”, not to disclose what he saw. He then made extra copies of documents “with some frequency”, folded them into his shirt pocket and took them home. Vogel himself calls each copy “a very serious violation of the security oath.”</p>
+<p>One of those copies was the “History of 10,000 ton gadget”. Vogel describes it as “a comprehensive mathematical model” of the first atomic test, from which “a great deal of very precise information” about the bomb’s design and military effects could be learned. Masters, he says, knew it mattered more than the organization charts he usually took. He kept it in an envelope in a box in his garage for 35 years. When he moved to a retirement home in 1980, the box went to a church rummage sale, where Vogel bought the document for 25 cents.</p>
+
+<h2>Where the account goes soft</h2>
+<p>Between those facts Vogel places a character reference:</p>
+<blockquote>“he certainly would never have disclosed atomic secrets to anyone”</blockquote>
+<p>Masters was “the type of guy who would take a signature cigarette ashtray from a hotel room”, and the copies were “souvenirs”. Vogel gives no source for this, and he could not know it. Nothing in the chapter shows who else saw the papers in that garage between 1944 and 1980. Vogel also passes over:</p>
+<ul>
+<li>Masters kept the document through the Rosenberg trial and executions, and never returned it.</li>
+<li>He then let it go to a public sale, where anyone could have bought it. That was a second breach.</li>
+<li>In the same chapter Vogel reports that Masters’s first wife, Charlie, wrote of “my Secret Service connection”, and that family members said she had been trained in counterespionage. So the man carrying copies home in his shirt pocket was married to a woman with security training. Vogel never asks whether she knew. She died in 1948.</li>
+<li>Vogel never says how he learned of Masters’s habits, whether he ever spoke to Masters, or whether anyone asked where the page came from when he took it to the laboratory’s Classification Office in August 1980, on Edward Teller’s advice.</li>
+</ul>
+<p>The chapter does not say why it is gentle. Masters’s family supplied its photograph of him, and Vogel himself held the page for years. Either could explain the softness. Neither changes what happened.</p>
+
+<div class="hyp">
+<h2>The hypothetical: if it had gone the other way</h2>
+<p><b>To Soviet intelligence, 1944–45.</b> Moscow was already running agents inside the Manhattan Project. This page would have told them that a test was coming and the yield the laboratory expected, and it would have shown, in Vogel’s words, the Project’s “complete confidence” in a 10,000-ton weapon. It came straight from the laboratory’s own copier, not from memory.</p>
+<p><b>To Moscow, after the war.</b> The last line would have been worth even more. If Vogel is right, it records that America’s first nuclear fireball rose over its own naval base, where 320 men died, 202 of them Black sailors. In the Cold War, Soviet propaganda made constant use of American racism. In those hands the line would have been a weapon of a different kind.</p>
+<p><b>To Tokyo or Berlin.</b> Either enemy would have learned that the bomb was real and only months away.</p>
+</div>
+
+<h2>What could have happened to Masters</h2>
+<ul>
+<li><b>Caught at the gate, 1944–45:</b> dismissal, questioning by Army counterintelligence, and possible prosecution under the Espionage Act of 1917.</li>
+<li><b>Had the page reached a foreign agent:</b> the same charge that sent the Rosenbergs to the electric chair. They were convicted of conspiracy to commit espionage in time of war, and their conspiracy began during the Second World War, when the Soviet Union was an ally. The war made the death penalty possible.</li>
+<li><b>Found in 1950–53:</b> a former Los Alamos man holding an original bomb calculation in the years of the Rosenberg trial would have faced the FBI and a grand jury. From September 1950, keeping such a document without authority was a crime in itself, even without intent to help a foreign power (18 U.S.C. § 793(e)). Masters kept his for thirty more years.</li>
+<li><b>What actually happened:</b> nothing. Vogel records no investigation of Masters, then or later.</li>
+</ul>
+
+<div><h2>Side by side</h2><div class="row"><figure><img src="masters/fuchs-badge.jpg" alt="Klaus Fuchs"><figcaption><b>Klaus Fuchs</b>Los Alamos badge photo. Los Alamos National Laboratory.</figcaption></figure><figure><img src="masters/greenglass.jpg" alt="David Greenglass"><figcaption><b>David Greenglass</b>Rosenberg trial exhibit. U.S. National Archives.</figcaption></figure><figure style="flex:1.6"><img src="masters/rosenbergs-1951.jpg" alt="Julius and Ethel Rosenberg"><figcaption><b>Ethel and Julius Rosenberg</b>Leaving court after the verdict, 1951. Roger Higgins, <i>New York World-Telegram &amp; Sun</i>; Library of Congress.</figcaption></figure><figure><img src="masters/paul-masters-1944.jpg" alt="Paul Masters"><figcaption><b>Paul Masters</b>Los Alamos, 1944. From Vogel, Chapter 2; courtesy of Mr. and Mrs. Wayne Clark.</figcaption></figure></div>
+<table>
+<tr><th>Person</th><th>What they had</th><th>Where it went</th><th>What happened</th></tr>
+<tr><td>Klaus Fuchs</td><td>Los Alamos physicist; the implosion design, from his own work</td><td>Soviet intelligence</td><td>14 years (Britain, 1950); served 9</td></tr>
+<tr><td>David Greenglass</td><td>Army machinist at Los Alamos; sketches of implosion parts, drawn from memory</td><td>Soviet intelligence, through Harry Gold</td><td>15 years; served about 9½</td></tr>
+<tr><td>Julius and Ethel Rosenberg</td><td>Never worked at Los Alamos; recruited Greenglass and passed on his material (Ethel’s part is still disputed)</td><td>Soviet intelligence</td><td>Executed, 19 June 1953</td></tr>
+<tr class="m"><td>Paul Masters</td><td>Los Alamos photo technician; a laboratory copy of the model of the first test</td><td>His garage; then a church rummage sale</td><td>Nothing</td></tr>
+</table></div>
+
+<h2>The measure of it</h2>
+<p>The Rosenbergs were sent to their deaths for helping to give away what the trial presented as the secret of the atom bomb: implosion. The title of Louis Nizer’s classic 1973 account of the case, <i>The Implosion Conspiracy</i>, carries that idea. What actually came out of Los Alamos through their circle was David Greenglass’s rough sketches, drawn from memory, of the molds for the explosive lenses. Those lenses were shaped charges of ordinary high explosive, built to squeeze the core. Most historians now judge the sketches of little or no value to the Soviet Union, which already had Klaus Fuchs’s far fuller account. In 2001 Greenglass admitted that he had lied on the stand about his sister typing his notes, to protect his wife.</p>
+<p>The end came with unusual speed. On 17 June 1953 Justice William O. Douglas stayed the execution. The justices had already left for the summer; the Chief Justice called them back to Washington in a special term the next day, and on 19 June they set the stay aside, six votes to three. The Rosenbergs were executed at Sing Sing that evening. Passing sentence two years before, Judge Irving Kaufman had called their crime “worse than murder.”</p>
+<p>Masters carried out of the laboratory not a sketch drawn from memory but a copy of the laboratory’s own calculation for the first test, from which, in Vogel’s words, “a great deal of very precise information” could be learned. Only luck decided where it went. His intent was small. The breach was not.</p>
+
+<p class="note">A hypothetical brief: nothing in the record shows the document reached anyone before 1980. “Treason” is not used; not even the Rosenbergs were charged with it.</p>
+<p class="more">In the book: Vogel’s Chapter 2, “Paul Masters, Captain Archie Kuntze and Madame Sun”, pages 5–8. The Teller meeting: <a href="evidence-teller.html">Dr. Edward Teller reads the document</a>. The document itself: <a href="evidence-gadget-document.html">“History of 10,000 ton gadget”</a>.</p>
+<nav class="pn" aria-label="Pages"><a href="evidence-gadget-document.html">← The Gadget document</a><a href="index.html#masters">Home</a><a href="evidence-teller.html">Teller reads it →</a></nav>
+<footer>
+  The Last Wave from Port Chicago &middot; 2026 Addendum to Chapter 2 &middot; 4 December 2026<br>
+  <span class="gyro-key" style="display:inline-block;font-size:1.2em;margin:.4em 0"><a href="https://gyro-sites.online/#colors" title="Why the colors?" style="color:inherit;text-underline-offset:2px">GYR-O</a>&nbsp;=<span aria-hidden="true" style="display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.06em;margin:0 .3em 0 .55em;background:#4c7a4e;-webkit-print-color-adjust:exact;print-color-adjust:exact"></span><b>G</b>reen &middot;<span aria-hidden="true" style="display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.06em;margin:0 .3em 0 .55em;background:#c9a227;-webkit-print-color-adjust:exact;print-color-adjust:exact"></span><b>Y</b>ellow &middot;<span aria-hidden="true" style="display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.06em;margin:0 .3em 0 .55em;background:#b4372c;-webkit-print-color-adjust:exact;print-color-adjust:exact"></span><b>R</b>ed &middot; <span style="white-space:nowrap">and sometimes<span aria-hidden="true" style="display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.06em;margin:0 .3em 0 .55em;background:#d2691e;-webkit-print-color-adjust:exact;print-color-adjust:exact"></span><a href="https://gyro-sites.online/auto-gyro.html" title="How a GYR-O site is built" style="color:inherit;text-underline-offset:2px"><b>O</b>range</a></span></span><br>
+  &copy; 2026 Walter Wilkinson, creator of the GYR-O website format. The underlying template is free for reuse, under the MIT license. View details: <a href="https://gyro-sites.online/legal.html">license and copyright</a>
+</footer>
+</div>
+</body>
+</html>
