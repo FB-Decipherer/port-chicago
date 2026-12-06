@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>“Johnny”: John von Neumann at Los Alamos &middot; The Last Wave from Port Chicago</title>
+<meta name="description" content="A brief profile of John von Neumann, the mathematician behind the implosion lenses, his August 1944 memo to Oppenheimer on underwater explosions, and where he fit among the scientists of the Manhattan Project.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#FCFAF5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+
+:root{--paper:#FCFAF5;--card:#F5F1E8;--ink:#1E1B16;--ink-mid:#4A443A;--rule:#DCD5C6;
+  --accent:#4C7A4E;--accentb:#B4372C;--gold:#C8992F;--done:#7FA981;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Source Serif 4",Georgia,serif;font-size:16.5px;line-height:1.62;}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px 80px;}
+header{padding:34px 0 20px;border-bottom:2px solid var(--ink);}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--accentb);}
+h1{font-size:36px;margin:8px 0 0;font-weight:600;letter-spacing:-.012em;}
+.sub{color:var(--ink-mid);margin-top:10px;}
+h2{font-size:21px;margin:40px 0 2px;font-weight:600;display:flex;gap:.6em;align-items:baseline;}
+h2 .n{font-family:"IBM Plex Mono",monospace;color:var(--gold);font-size:.72em;flex:none;}
+h3{font-size:15px;font-family:"IBM Plex Mono",monospace;color:var(--accent);
+  margin:22px 0 2px;letter-spacing:.02em;}
+p{margin:9px 0 0;} p.hint{color:var(--ink-mid);font-size:15px;margin-top:4px;}
+
+p{margin:9px 0 0;} p.hint{color:var(--ink-mid);font-size:15px;margin-top:4px;}
+ul{margin:9px 0 0;padding-left:1.15rem;} li{margin:5px 0;}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:.9em;}
+.verdict{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);
+  border-radius:8px;padding:15px 18px;margin:20px 0 0;}
+.verdict b{color:var(--accent);}
+.warn{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accentb);
+  border-radius:8px;padding:15px 18px;margin:20px 0 0;}
+.warn b{color:var(--accentb);}
+.holder{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--ink-mid);margin:16px 0 0;}
+.holder b{color:var(--ink);}
+table{border-collapse:collapse;width:100%;margin:16px 0 0;font-size:15px;}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--rule);}
+th{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-mid);font-weight:500;border-bottom:1.5px solid var(--ink);}
+td:first-child{font-weight:600;width:11rem;}
+.src{font-size:14px;color:var(--ink-mid);margin-top:8px;}
+.src a{color:inherit;}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule);}
+a:hover{border-bottom-color:var(--accent);}
+footer{margin-top:52px;padding-top:16px;border-top:1px solid var(--rule);
+  font-size:14px;color:var(--ink-mid);}
+@media (max-width:640px){
+  h1{font-size:29px;} table{font-size:14px;} th,td{padding:8px 7px;}
+  td:first-child{width:auto;}
+}
+@media print{.wrap{max-width:none;} a{border:0;}}
+
+h3{font-size:18px;font-family:"Source Serif 4",Georgia,serif;color:var(--ink);
+  font-weight:600;margin:30px 0 2px;letter-spacing:-.004em;}
+h2{margin-top:44px;}
+
+/* Wikipedia links: a light dotted underline, so they read as Wikipedia at a glance. Source-card buttons (.rlink) keep their box. 7 Nov 2026. */
+a[href*="wikipedia.org"]:not(.rlink){text-decoration:none;border-bottom:1px dotted rgba(110,104,94,.5);}
+a[href*="wikipedia.org"]:not(.rlink):hover{border-bottom-color:var(--accentb,#B4372C);}
+</style>
+<style>
+.claim{font-size:19px;font-style:italic;color:var(--ink-mid);margin:12px 0 0;}
+blockquote{margin:14px 0 0;padding:6px 0 6px 16px;border-left:4px solid var(--gold);font-size:18px;}
+.more{margin-top:26px;color:var(--ink-mid);font-size:15px;}
+.note{margin-top:26px;color:var(--ink-mid);font-size:14px;border-top:1px solid var(--rule);padding-top:10px;}
+.hyp{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accentb);border-radius:8px;padding:4px 18px 14px;margin:28px 0 0;}
+.hyp h2{margin-top:14px;font-size:19px;}
+figure.ph{float:right;width:300px;max-width:45%;margin:8px 0 10px 20px;}
+figure.ph img{width:100%;border:1px solid var(--rule);display:block;}
+figcaption{font-size:13.5px;color:var(--ink-mid);margin-top:4px;line-height:1.4;}
+.row{display:grid;grid-template-columns:1fr 1fr 1.6fr 1fr;gap:14px;margin:16px 0 0;}
+.row figure{margin:0;text-align:center;}
+.row img{width:100%;height:190px;object-fit:cover;border:1px solid var(--rule);display:block;}
+.row figcaption b{color:var(--ink);display:block;}
+tr.m td{background:var(--card);}
+td:first-child{width:auto;white-space:nowrap;}
+h2::after{content:"";}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:34px;padding-top:14px;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;font-size:13px;}
+@media (max-width:640px){figure.ph{float:none;width:100%;max-width:none;margin:14px 0 0;}.row{grid-template-columns:1fr 1fr;}.row img{height:160px;}td:first-child{white-space:normal;}}
+</style>
+<style>
+.tl{margin:10px 0 0;font-size:15px;}
+.tl td:first-child{white-space:nowrap;width:8.5rem;}
+.tl tr.k td{background:#FBF0C9;}
+.org{font-family:"IBM Plex Mono",monospace;font-size:12px;line-height:1.35;margin:18px 0 0;}
+.org .bx{border:1px solid var(--ink-mid);background:#fff;padding:6px 9px;text-align:center;border-radius:4px;}
+.org .bx b{display:block;font-size:12.5px;color:var(--ink);}
+.org .bx i{color:var(--ink-mid);font-style:normal;}
+.org .c{display:flex;justify-content:center;}
+.org .v{width:1px;height:14px;background:var(--ink-mid);margin:0 auto;}
+.org .top{background:var(--card);}
+.org .mid{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0;}
+.org .dash{width:34px;border-top:2px dashed var(--gold);}
+.org .jvn{border:2px solid var(--gold);background:#FBF0C9;}
+.org .divs{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;border-top:1px solid var(--ink-mid);padding-top:10px;}
+.org .divs .hot{border:1.5px dashed var(--gold);}
+.org .sites{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px;}
+.org .sites .bx{background:#F8F6F1;}
+.org .hl{background:#FBF0C9;padding:0 3px;}
+.org .cap{font-family:"Source Serif 4",Georgia,serif;font-size:13.5px;color:var(--ink-mid);margin-top:8px;text-align:center;}
+@media (max-width:700px){.org .divs{grid-template-columns:repeat(2,1fr);}.org .sites{grid-template-columns:1fr 1fr;}.org .mid{grid-template-columns:1fr;}.org .mid .dash{display:none;}.org .mid .sp{display:none;}.org .jvn{margin-top:8px;}.tl td:first-child{width:auto;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">2026 Addendum · A brief profile &middot; port-chicago.online</div>
+  <h1>“Johnny”: John von Neumann at Los Alamos</h1>
+  <p class="claim">The man many called the greatest mind of the century worked on the hardest secret at Los Alamos, the implosion. Weeks after Port Chicago, he was writing to Oppenheimer about what big underwater explosions do to the water around them.</p>
+</header>
+
+<h2>Who he was</h2>
+<figure class="ph" style="width:220px"><img src="vonneumann/vonneumann-LANL.jpg" alt="John von Neumann"><figcaption>John von Neumann, Los Alamos identification photo. Los Alamos National Laboratory.</figcaption></figure>
+<p>Born Neumann János in Budapest in 1903, he came to Princeton in 1930 and in 1933 became one of the first professors at the Institute for Advanced Study, alongside Einstein. Everyone called him “Johnny”. The parties at his Princeton house were, in the words of the mathematician Paul Halmos, “frequent, and famous, and long.” He drove fast and badly, and one Princeton intersection became known as “von Neumann corner” for his accidents.</p>
+<p>He is also, more than anyone, the father of the computer as we know it. In 1945 he wrote the <i>First Draft of a Report on the EDVAC</i>, which set out a machine that keeps its own program in memory beside its data. He wrote it on the train to Los Alamos. Almost every computer since has followed that plan, still called the “von Neumann architecture”. (ENIAC’s builders, Eckert and Mauchly, argued with some justice that the ideas were partly theirs.)</p>
+
+<h2>What he did at Los Alamos</h2>
+<p>Before Los Alamos, von Neumann was already the country’s leading expert on shock waves. He consulted for the Army’s Ballistic Research Laboratory and for the Navy’s Bureau of Ordnance, which was studying underwater explosions. Oppenheimer brought him in, and on 20 September 1943 he began work on the implosion. Seth Neddermeyer’s team was trying to crush a hollow metal shell with a gentle squeeze of explosive. Von Neumann showed that a much larger, faster charge could squeeze a solid core far more strongly, so the bomb would need less of its scarce fuel. With the British physicist James Tuck he worked out the mathematics of the “explosive lenses” that shaped the blast into a perfectly even inward push. That design became the Trinity device and the bomb dropped on Nagasaki. He also served on the committee that chose the Japanese target cities, and he watched the Trinity test.</p>
+
+<div class="hyp">
+<h2>Water, harbors and 17 July 1944</h2>
+<p>This book’s hypothesis is that Port Chicago was a test of a harbor-busting weapon, made at a time when nobody yet knew how an atomic bomb would reach its target. Japan’s Pacific strongholds, such as its fleet anchorage at Truk, were island harbors. These are the documented dates that bear on it:</p>
+<table class="tl">
+<tr><td>2 Aug 1939</td><td>The letter to President Roosevelt, always called “Einstein’s letter”, was written by Leo Szilard and signed by Einstein. Szilard tells the story in his recollections. It warns that one such bomb, “carried by boat and exploded in a port,” might destroy the whole port.</td></tr>
+<tr><td>1943</td><td>Einstein signs on as a consultant on high explosives to the Navy’s Bureau of Ordnance. His surviving letters discuss torpedo fuses.</td></tr>
+<tr class="k"><td>17 July 1944</td><td>A Los Alamos meeting abandons the plutonium gun bomb (“Thin Man”), so plutonium can be used only by implosion, von Neumann’s field. At 10:18 that night the Port Chicago pier explodes. The same date is a matter of record. A link between the two is not.</td></tr>
+<tr class="k"><td>28 Aug 1944</td><td>Von Neumann to Oppenheimer, memorandum “Surface water waves excited by an underwater explosion”. It reports Navy tests of 3,000 to 46,000 pounds of TNT set off on the bottom in 40 feet of water, and works out the waves they raise. Issued at Los Alamos as <a href="https://sgp.fas.org/othergov/doe/lanl/lib-www/la-pubs/00339133.html">LAMS-128</a>, 2 September 1944.</td></tr>
+<tr><td>Dec 1944</td><td>The bomber group that will drop the bomb, the 509th Composite, is formed, flying specially modified B-29s. Delivery by air is now the plan.</td></tr>
+</table>
+</div>
+
+<h2>Where Johnny fit: the scientists of the Manhattan Project, 1944–45</h2>
+<p>He was never a full-time member of the laboratory. He was a consultant who came and went, and he reported to Oppenheimer himself. On paper he sat outside the chain of command. In the work, he sat near the top: Hans Bethe, head of the Theoretical Division, once wondered whether a brain like Johnny’s indicated “a species superior to that of man.”</p>
+<div class="org" role="img" aria-label="Organization chart: Military Policy Committee, then General Groves, then Oppenheimer, with von Neumann as a consultant beside Oppenheimer; below, the Los Alamos divisions and the other laboratories">
+<div class="c"><div class="bx top"><b>Military Policy Committee</b>Vannevar Bush (chair) · James B. Conant<br><i>Civilian scientists over the whole Project</i></div></div>
+<div class="v"></div>
+<div class="c"><div class="bx top"><b>Gen. Leslie R. Groves</b><i>Army commander, Manhattan Project</i></div></div>
+<div class="v"></div>
+<div class="mid"><div class="sp"></div><div class="bx top"><b>J. Robert Oppenheimer</b><i>Director, Los Alamos Laboratory</i></div><div style="display:flex;align-items:center"><div class="dash"></div><div class="bx jvn"><b>John von Neumann</b>Consultant, reporting to Oppenheimer<br><i>Implosion · lenses · shock waves</i></div></div></div>
+<div class="v"></div>
+<div class="divs">
+<div class="bx hot"><b>T</b>Theoretical<br>Hans Bethe</div>
+<div class="bx hot"><b>G</b>Gadget (bomb physics)<br>Robert Bacher</div>
+<div class="bx hot"><b>X</b>Explosives<br>George Kistiakowsky</div>
+<div class="bx"><b>F</b>Advanced problems<br>Enrico Fermi</div>
+<div class="bx"><b>R</b>Research<br>Robert Wilson</div>
+<div class="bx"><b>CM</b>Chemistry and metallurgy<br>Joseph Kennedy</div>
+<div class="bx"><b>O</b>Ordnance<br>Capt. William Parsons, USN</div>
+</div>
+<div class="sites">
+<div class="bx"><b>Metallurgical Laboratory, Chicago</b>Arthur Compton<br><span class="hl">Leo Szilard, chief physicist</span></div>
+<div class="bx"><b>Radiation Laboratory, Berkeley</b>Ernest Lawrence</div>
+<div class="bx"><b>SAM Laboratories, Columbia</b>Harold Urey</div>
+<div class="bx"><b>Other consultants</b>Niels Bohr · I. I. Rabi</div>
+</div>
+<p class="cap">Los Alamos divisions after the reorganization of August 1944. Dashed outlines: the divisions von Neumann’s implosion work fed most directly. Leo Szilard conceived the nuclear chain reaction in 1933, wrote the 1939 letter, and with Fermi built the first reactor in Chicago in 1942.</p>
+</div>
+
+<h2>The implosion secret</h2>
+<p>Implosion was the real secret, and the record leaves no doubt of it. After 17 July 1944, it was the only way to make a bomb from plutonium, and plutonium was the only bomb fuel the reactors could make in quantity. Whoever had implosion had the means to build atomic bombs in numbers. That is why a man of von Neumann’s standing was put on it.</p>
+<p>The same word ran through the Rosenberg case, as told in <a href="addendum-paul-masters.html">The Shirt-Pocket Breach</a>. The trial presented David Greenglass’s sketches of implosion lens molds as the secret of the bomb, and Louis Nizer called his 1973 book on the case <i>The Implosion Conspiracy</i>. The case ended with an atomic question. Justice Douglas’s stay of 17 June 1953 rested on whether the Atomic Energy Act of 1946, which allowed death only if a jury recommended it, should have governed instead of the Espionage Act. The Court, called back in special term, ruled six to three that it did not, because the conspiracy began before 1946.</p>
+<p>The lens mathematics came from von Neumann. The sketches the Rosenbergs were executed for were crude drawings of the molds that held his lenses. Whether anything more lay behind the secrecy around implosion is the question this book asks. The records opened so far do not answer it.</p>
+
+<p class="note">Sources: Paul R. Halmos, “The Legend of John von Neumann,” <i>American Mathematical Monthly</i>, 1973; Clay Blair Jr., “Passing of a Great Mind,” <i>Life</i>, 25 February 1957 (Bethe); Britannica, “John von Neumann”; <a href="https://ahf.nuclearmuseum.org/ahf/profile/john-von-neumann">Atomic Heritage Foundation profile</a> (20 September 1943); Lillian Hoddeson and others, <i>Critical Assembly</i> (Cambridge, 1993), and Los Alamos and <a href="https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1945/implosion_necessity.htm">OSTI Manhattan Project histories</a> (17 July 1944 decision, divisions); J. von Neumann to J. R. Oppenheimer, 28 August 1944, LAMS-128, Los Alamos report library (<a href="https://sgp.fas.org/othergov/doe/lanl/lib-www/la-pubs/00339133.pdf">copy at sgp.fas.org</a>); <a href="https://www.osti.gov/opennet/manhattan-project-history/Events/1939-1942/einstein_letter.htm">Einstein–Szilard letter</a>, 2 August 1939, FDR Library; Spencer R. Weart and Gertrud Weiss Szilard, eds., <i>Leo Szilard: His Version of the Facts</i> (MIT Press, 1978); <a href="https://docsteach.org/documents/document/1-letter-of-albert-einstein-to-the-lieutenant-stephen-brunauer-us-navy-bureau-of-ordnance">Einstein–Brunauer letters</a>, U.S. National Archives; <i>Rosenberg v. United States</i>, 346 U.S. 273 (1953). Von Neumann died of cancer on 8 February 1957, aged 53; some have suggested radiation exposure at the test sites as a cause, which cannot be proved.</p>
+<p class="more">In the book: 2026 edition, pages 62–63.</p>
+<nav class="pn" aria-label="Pages"><a href="addendum-paul-masters.html">← The Shirt-Pocket Breach</a><a href="index.html#vonneumann">Home</a><a href="evidence-gadget-document.html">The Gadget document →</a></nav>
+<footer>
+  The Last Wave from Port Chicago &middot; 2026 Addendum &middot; 6 December 2026<br>
+  <span class="gyro-key" style="display:inline-block;font-size:1.2em;margin:.4em 0"><a href="https://gyro-sites.online/#colors" title="Why the colors?" style="color:inherit;text-underline-offset:2px">GYR-O</a>&nbsp;=<span aria-hidden="true" style="display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.06em;margin:0 .3em 0 .55em;background:#4c7a4e;-webkit-print-color-adjust:exact;print-color-adjust:exact"></span><b>G</b>reen &middot;<span aria-hidden="true" style="display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.06em;margin:0 .3em 0 .55em;background:#c9a227;-webkit-print-color-adjust:exact;print-color-adjust:exact"></span><b>Y</b>ellow &middot;<span aria-hidden="true" style="display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.06em;margin:0 .3em 0 .55em;background:#b4372c;-webkit-print-color-adjust:exact;print-color-adjust:exact"></span><b>R</b>ed &middot; <span style="white-space:nowrap">and sometimes<span aria-hidden="true" style="display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.06em;margin:0 .3em 0 .55em;background:#d2691e;-webkit-print-color-adjust:exact;print-color-adjust:exact"></span><a href="https://gyro-sites.online/auto-gyro.html" title="How a GYR-O site is built" style="color:inherit;text-underline-offset:2px"><b>O</b>range</a></span></span><br>
+  &copy; 2026 Walter Wilkinson, creator of the GYR-O website format. The underlying template is free for reuse, under the MIT license. View details: <a href="https://gyro-sites.online/legal.html">license and copyright</a>
+</footer>
+</div>
+</body>
+</html>
