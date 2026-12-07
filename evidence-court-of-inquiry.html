@@ -89,6 +89,16 @@ figcaption{font-size:14px;color:var(--ink-mid);margin-top:4px;}
 .mini-org .tie{align-self:center;white-space:nowrap;text-align:center;font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.2;color:var(--gold);border-bottom:2px dashed var(--gold);padding-bottom:3px;margin:0 8px;}
 .mini-org .bx.out{background:transparent;border-style:dashed;}
 @media (max-width:640px){.mini-org .row{flex-direction:column;}.mini-org .ar{width:auto;transform:rotate(90deg);line-height:1;margin:2px 0;}.mini-org .tie{width:auto;border-bottom:none;border-left:2px dashed var(--gold);margin:4px 0 4px 18px;padding:2px 0 2px 8px;text-align:left;}}
+/* "Where he fit" charts: vertical (7 Dec 2026). Chain of command top to bottom, caption beside it; caption below on phones. */
+.mini-org{display:grid;grid-template-columns:minmax(0,300px) 1fr;column-gap:24px;align-items:start;}
+.mini-org .t{grid-column:1/-1;}
+.mini-org .row{grid-column:1;flex-direction:column;align-items:stretch;}
+.mini-org .bx,.mini-org .bx.me{flex:none !important;text-align:center;}
+.mini-org .ar{align-self:center;width:0;height:14px;border-left:2px solid var(--gold);font-size:0;color:transparent;transform:none;margin:0;}
+.mini-org .tie{align-self:stretch;width:auto;white-space:nowrap;text-align:left;border-bottom:none;border-left:2px dashed var(--gold);margin:0 0 0 50%;padding:5px 0 5px 8px;}
+.mini-org .tie .dir{display:inline-block;transform:rotate(90deg);}
+.mini-org .c{grid-column:2;margin-top:0;}
+@media (max-width:640px){.mini-org{display:block;}.mini-org .c{margin-top:8px;}}
 </style>
 </head>
 <body>
